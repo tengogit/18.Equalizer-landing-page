@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+:root {
+    --allText-color: #191826;
+    --main-bg-color: #191826;
+    --main-box-bg: #FA7453;
+    --a-ios-font-color: #FCFAF9;
+    --a-ios-bg: #191826;
+    --a-android-bg: #FCFAF9;
+    --footer-bg: #FAFAFA;
+
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.cont {
+    height: auto;
+    width: 100%;
+    max-width: 420px;
+    text-align: left;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+body {
+    user-select: none;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    min-height: 100dvh;
+    font-family: "IBM Plex Sans", sans-serif;
+    background-image: url(./assets/body-bg-mobile.png);
+    background-repeat: no-repeat;
+    background-position: top right;
+
+
+}
+
+header {
+    width: 100%;
+    height: auto;
+    padding: 64px 20px;
+
+
+}
+
+.header-txt {
+    margin-top: 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 335px;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: var(--allText-color);
+
+}
+
+p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    color: var(--allText-color);
+
+}
+
+main {
+    margin-top: 110px;
+    width: 100%;
+    height: 1005px;
+    background-color: var(--main-bg-color);
+    background-image: url(./assets/main-bg-mob.png);
+    background-repeat: no-repeat;
+    background-position: center top;
+    position: relative;
+}
+
+main picture {
+    position: absolute;
+    left: 25%;
+    top: -110px;
+}
+
+.main-box {
+    padding: 48px 20px;
+    background-color: var(--main-box-bg);
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 380px;
+
+}
+
+.main-box-txt {
+    width: 335px;
+    margin: 0 auto;
+}
+
+h2 {
+    caret-color: var(--allText-color);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 110%;
+    margin-bottom: 24px;
+}
+
+.price {
+    margin-top: 40px;
+}
+
+.links {
+    width: 335px;
+    margin: 0 auto;
+    margin-top: 48px;
+    display: grid;
+    gap: 16px;
+}
+
+a {
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+    gap: 6px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 180%;
+    width: 100%;
+    cursor: pointer;
+    text-align: center;
+
+}
+
+.links a:first-child {
+    background-color: var(--a-ios-bg);
+    color: var(--a-ios-font-color);
+    padding: 16px 95px;
+    height: 64px;
+}
+
+.links a:last-child {
+    background-color: var(--a-android-bg);
+    color: var(--allText-color);
+    padding: 16px 76px;
+    height: 64px;
+
+}
+
+footer {
+    width: 100%;
+    height: auto;
+    background-color: var(--footer-bg);
+    padding: 64px 20px 40px 20px;
+    position: relative;
+}
+
+.footer-txt {
+    width: 335px;
+    display: grid;
+    gap: 32px;
+}
+
+footer p {
+    font-size: 16px;
+}
+
+footer a {
+    padding: 0;
+    color: var(--allText-color);
+    line-height: 150%;
+}
+
+address {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: max-content;
+    height: max-content;
+}
+
+.social {
+    display: flex;
+}
+
+strong {
+    width: max-content;
+    height: max-content;
+}
+.scroll-up{
+    width:max-content;
+    height: max-content;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 82%;
+    left: 90%;
+ 
+}

@@ -1,0 +1,94 @@
+@media(min-width:768px) {
+    header {
+        padding: 64px 40px;
+        background-image: url(./assets/header-bg-tab.png);
+        background-repeat: no-repeat;
+        background-position: right;
+    }
+
+    body {
+        background-image: url(./assets/body-ng-tab.png);
+    }
+
+    .header-txt {
+        margin-top: 128px;
+        width: 504px
+    }
+
+    h1 {
+
+        line-height: 100%;
+        font-size: 64px;
+        letter-spacing: -1px;
+    }
+
+    h1+p {
+
+        font-size: 18px;
+    }
+
+    main {
+        margin-top: 200px;
+        border-radius: 12px;
+        width: 680px;
+        height: 600px;
+        background-position-x: 10px;
+    }
+
+    .cont {
+        max-width: 768px;
+        padding: 0 44px 200px 44px;
+    }
+
+    .main-box {
+        width: 356px;
+        height: 628px;
+        border-radius: 16px;
+        padding: 48px;
+        top: 80px;
+        left: 40%;
+    }
+
+    .main-box-txt {
+        width: 260px;
+    }
+
+    .main-box-txt p {
+        font-size: 18px;
+    }
+
+
+    main picture {
+        left: 9%;
+    }
+
+    .links {
+        width: 246px;
+    }
+
+    .links a:first-child {
+        padding: 16px 50px;
+    }
+
+    .links a:last-child {
+        padding: 16px 32px;
+    }
+
+    footer {
+        padding: 64px 40px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .footer-txt {
+        width: 688px;
+
+
+    }
+    .scroll-up{
+        display: none;
+    }
+
+
+
+}
